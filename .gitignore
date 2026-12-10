@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+dist/
+*/node_modules
+
+# Rust
+target/
+
+# Environment
+.env
+.env.local
+
+# Benchmark results
+results/*.json
+results/*.csv
+results/*.log
+
+# macOS
+.DS_Store

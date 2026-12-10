@@ -1,0 +1,48 @@
+{
+  "tenantId": "00000000000000000001d8c7",
+  "branchId": "00000000000000000001d8ca",
+  "invoiceNumber": "BENCH-000000000001",
+  "statusPayment": "paid",
+  "statusOrder": "done",
+  "paymentMethod": "qris",
+  "tenant": {
+    "name": "Benchmark Tenant 96",
+    "email": "tenant96@example.com",
+    "phone": "080000000000",
+    "plan": "basic"
+  },
+  "branch": {
+    "name": "Branch 3",
+    "phone": "080000000000"
+  },
+  "cashier": {
+    "id": "00000000000000000001d8d3",
+    "name": "Cashier 9",
+    "email": "cashier-96-9@example.com"
+  },
+  "customer": {
+    "name": "Guest"
+  },
+  "items": [
+    {
+      "productId": "00000000000000000001dbb7",
+      "productName": "Product 183",
+      "variantId": "00000000000000000001dbb9",
+      "variantName": "Variant 2",
+      "sku": "SKU-96-183-2",
+      "price": 37000,
+      "cost": 22200,
+      "qty": 1,
+      "addons": [
+        {
+          "addonId": "00000000000000000001ddab",
+          "name": "Addon 29",
+          "price": 9000
+        }
+      ]
+    }
+  ],
+  "discountAmount": 2300,
+  "taxRate": 10,
+  "paidAmount": 48070
+}
