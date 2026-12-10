@@ -17,3 +17,6 @@ results/*.log
 
 # macOS
 .DS_Store
+
+# Generated benchmark dataset
+database/generated/

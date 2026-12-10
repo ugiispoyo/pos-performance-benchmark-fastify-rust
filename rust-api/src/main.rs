@@ -1,4 +1,5 @@
 mod config;
+mod models;
 
 use axum::{Json, Router, extract::State, http::StatusCode, response::IntoResponse, routing::get};
 
